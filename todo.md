@@ -1,0 +1,28 @@
+# MedBridge TODO
+
+- [x] Update theme colors to medical blue palette
+- [x] Set up tab navigation (Home, Assess, History, Settings)
+- [x] Add icon mappings for all tabs
+- [x] Build Home Dashboard screen with quick actions and recent cases
+- [x] Build Camera Capture screen for photo assessment
+- [x] Build Patient Info Form screen
+- [x] Build Diagnosis Results screen with severity and treatment
+- [x] Build Case History screen with search and filters
+- [x] Build Case Detail screen
+- [x] Build Settings screen with language and model management
+- [x] Build Language Selector modal/screen
+- [x] Implement local storage for cases using AsyncStorage
+- [x] Implement offline medical triage logic
+- [x] Implement multilingual support (40 languages)
+- [x] Implement severity classification system (Mild/Moderate/Severe/Critical)
+- [x] Implement offline indicator banner
+- [x] Generate app logo and branding assets
+- [x] Update app.config.ts with branding info
+- [x] Write and pass unit tests
+- [ ] Implement case export functionality (CSV/PDF)
+- [ ] Implement voice note recording for symptom description
+- [ ] Polish UI interactions and haptic feedback
+- [ ] Prepare hackathon writeup
+- [ ] Record 3-minute video demo
+- [ ] Create public GitHub repository
+- [ ] Deploy live demo
