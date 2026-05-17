@@ -2,6 +2,14 @@
 
 A mobile-first clinical documentation platform designed for healthcare workers in resource-limited settings where internet connectivity is unreliable or unavailable.
 
+## 🎬 Demo & Submission
+
+**📹 Watch the Full Demo:** [YouTube - MedBridge Hackathon Demo](https://youtu.be/WTkcWKgRGJM) (3:36 minutes)
+
+**📄 Full Submission Document:** [SUBMISSION.md](./SUBMISSION.md) (1,636 words)
+
+---
+
 ## 🎯 Mission
 
 Enable healthcare workers in remote and rural areas to provide consistent, high-quality patient care by ensuring clinical documentation is never interrupted by connectivity issues.
