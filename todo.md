@@ -19,10 +19,11 @@
 - [x] Generate app logo and branding assets
 - [x] Update app.config.ts with branding info
 - [x] Write and pass unit tests
-- [ ] Implement case export functionality (CSV/PDF)
-- [ ] Implement voice note recording for symptom description
-- [ ] Polish UI interactions and haptic feedback
+- [x] Implement voice note recording for symptom description
+- [x] Implement case export functionality (CSV/PDF)
+- [x] Polish UI interactions and haptic feedback
 - [ ] Prepare hackathon writeup
 - [ ] Record 3-minute video demo
 - [ ] Create public GitHub repository
 - [ ] Deploy live demo
+- [x] Write 3-minute video demo script for hackathon submission

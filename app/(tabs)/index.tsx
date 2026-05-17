@@ -5,6 +5,7 @@ import { IconSymbol } from "@/components/ui/icon-symbol";
 import { useColors } from "@/hooks/use-colors";
 import { useCaseStore } from "@/lib/case-store";
 import { SEVERITY_CONFIG } from "@/lib/types";
+import { hapticLight, hapticMedium } from "@/lib/haptics-utils";
 import type { CaseRecord } from "@/lib/types";
 
 export default function HomeScreen() {
@@ -24,7 +25,10 @@ export default function HomeScreen() {
 
     return (
       <Pressable
-        onPress={() => router.push({ pathname: "/case-detail" as any, params: { id: item.id } })}
+        onPress={async () => {
+          await hapticLight();
+          router.push({ pathname: "/case-detail" as any, params: { id: item.id } });
+        }}
         style={({ pressed }) => [styles.caseCard, { backgroundColor: colors.surface, borderColor: colors.border }, pressed && { opacity: 0.7 }]}
       >
         <View style={[styles.severityDot, { backgroundColor: severity.color }]} />
@@ -51,10 +55,13 @@ export default function HomeScreen() {
           <Text style={[styles.appTitle, { color: colors.foreground }]}>MedBridge</Text>
           <Text style={[styles.appSubtitle, { color: colors.muted }]}>Clinical Triage Assistant</Text>
         </View>
-        <Pressable
-          onPress={() => router.push("/(tabs)/settings" as any)}
-          style={({ pressed }) => [styles.langBadge, { backgroundColor: colors.surface, borderColor: colors.border }, pressed && { opacity: 0.7 }]}
-        >
+      <Pressable
+        onPress={async () => {
+          await hapticLight();
+          router.push("/(tabs)/settings" as any);
+        }}
+        style={({ pressed }) => [styles.langBadge, { backgroundColor: colors.surface, borderColor: colors.border }, pressed && { opacity: 0.7 }]}
+      >
           <IconSymbol name="globe" size={16} color={colors.primary} />
           <Text style={[styles.langText, { color: colors.primary }]}>{state.settings.languageLabel}</Text>
         </Pressable>
@@ -68,7 +75,10 @@ export default function HomeScreen() {
 
       {/* New Assessment CTA */}
       <Pressable
-        onPress={() => router.push("/(tabs)/assess")}
+        onPress={async () => {
+          await hapticMedium();
+          router.push("/(tabs)/assess");
+        }}
         style={({ pressed }) => [styles.ctaButton, { backgroundColor: colors.primary }, pressed && { transform: [{ scale: 0.97 }], opacity: 0.9 }]}
       >
         <IconSymbol name="camera.fill" size={32} color="#FFFFFF" />
@@ -103,7 +113,13 @@ export default function HomeScreen() {
       {recentCases.length > 0 && (
         <View style={styles.sectionHeader}>
           <Text style={[styles.sectionTitle, { color: colors.foreground }]}>Recent Cases</Text>
-          <Pressable onPress={() => router.push("/(tabs)/history" as any)} style={({ pressed }) => pressed && { opacity: 0.7 }}>
+          <Pressable
+            onPress={async () => {
+              await hapticLight();
+              router.push("/(tabs)/history" as any);
+            }}
+            style={({ pressed }) => pressed && { opacity: 0.7 }}
+          >
             <Text style={[styles.seeAll, { color: colors.primary }]}>See All</Text>
           </Pressable>
         </View>
